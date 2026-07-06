@@ -13,7 +13,7 @@
 }
 
 .active-link {
-  color: darkgrey;
+  color: darkgrey !important;
   font-weight: bold;
 
   border-bottom: 2px solid darkgrey;
@@ -25,9 +25,10 @@
   color: white;
 }
 
-
-.font-custom:hover {
-  color: darkgrey
+.font-custom:hover,
+.font-custom:focus,
+.font-custom:active {
+  color: darkgrey !important;
 }
 
 .dropdown-menu {

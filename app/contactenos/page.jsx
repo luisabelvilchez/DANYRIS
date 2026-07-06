@@ -237,7 +237,11 @@ const [error, setError] = useState('');
                                 <i class="bi bi-telephone-fill"></i>
                                 <div>
                                     <span class="label">Teléfonos</span><br />
-                                    <strong>+51 913 589 865 / +51 904 382 297 / 01 741-0619</strong>
+                                    <strong>
+                                    01 741-0619<br />
+                                    +51 991 863 749<br />
+                                    +51 913 589 865<br />
+                                    +51 991 824 695<br /></strong>
                                 </div>
                             </div>
 
@@ -245,7 +249,10 @@ const [error, setError] = useState('');
                                 <i class="bi bi-whatsapp"></i>
                                 <div>
                                     <span class="label">WhatsApp</span><br />
-                                    <strong>913 589 865 / 904 382 297</strong>
+                                    <strong>
+                                    991 863 749<br /> 
+                                    913 589 865<br /> 
+                                    991 824 695<br /></strong>
                                 </div>
                             </div>
 

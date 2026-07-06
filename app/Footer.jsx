@@ -104,7 +104,11 @@ export default function Footer() {
               <i className="bi bi-telephone me-2 text-white"></i>
               <div>
                 <span className="text-gray-300">Teléfonos</span><br />
-                <strong className="text-white">(+51) 913 589 865 / 01 741-0619</strong>
+                <strong className="text-white">
+                 01 741-0619<br />
+                (+51) 991 863 749<br />
+                (+51) 913 589 865<br />
+                (+51) 991 824 695<br/> </strong>
               </div>
             </div>
 
@@ -112,7 +116,10 @@ export default function Footer() {
               <i className="bi bi-whatsapp me-2 text-white"></i>
               <div>
                 <span className="text-gray-300">WhatsApp</span><br />
-                <strong className="text-white">913 589 865</strong>
+                <strong className="text-white">
+                991 863 749<br /> 
+                913 589 865<br />
+                991 824 695</strong>
               </div>
             </div>
 

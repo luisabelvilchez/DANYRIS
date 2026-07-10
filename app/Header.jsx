@@ -2,6 +2,8 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
+// 1. IMPORTAMOS LINK DE NEXT.JS
+import Link from 'next/link';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,8 +11,6 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const dropdownRef = useRef(null);
-
-
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -40,11 +40,11 @@ export default function Header() {
     <nav className={`navbar header navbar-expand-lg ${scrolled ? 'navbar-scrolled' : 'navbar-transparent'}`}>
       <div className="container-fluid">
         <div className="absolute left-0 lg:static">
-          <a className="navbar-brand mx-auto lg:mx-0 flex justify-center" href="/">
+          {/* Cambiado a Link para el Home */}
+          <Link className="navbar-brand mx-auto lg:mx-0 flex justify-center" href="/">
             <img src="/img/Logo_DANYRIS-Color-Horizontal-1024x212-1.png" alt="Logo Danyris" height="60" />
-          </a>
+          </Link>
         </div>
-
 
         <button
           className="navbar-toggler"
@@ -60,15 +60,16 @@ export default function Header() {
         <div className={`collapse navbar-collapse ${isOpen ? 'show' : ''} w-full bg-[#0d114f] mt-2 lg:mt-0`} id="navbarSupportedContent">
           <ul className="navbar-nav w-full flex flex-col gap-2 text-white text-start px-4 py-2 lg:flex-row lg:items-center lg:justify-end lg:gap-4">
             <li className="nav-item">
-              <a className={`nav-link font-custom ${pathname === '/' ? 'active-link' : ''}`} href="/">Inicio</a>
+              <Link className={`nav-link font-custom ${pathname === '/' ? 'active-link' : ''}`} href="/">Inicio</Link>
             </li>
             <li className="nav-item">
-              <a className={`nav-link font-custom ${pathname === '/nosotros' ? 'active-link' : ''}`} href="/nosotros">Nosotros</a>
+              <Link className={`nav-link font-custom ${pathname === '/nosotros' ? 'active-link' : ''}`} href="/nosotros">Nosotros</Link>
             </li>
+            
             <li ref={dropdownRef} className={`nav-item dropdown${dropdownOpen ? ' show' : ''}`}>
               <a
-                className={`nav-link dropdown-toggle font-custom custom ${pathname.startsWith('/servicios') ? 'active-link' : ''}`}
-                href="/servicios"
+                className={`nav-link dropdown-toggle font-custom custom ${pathname.startsWith('/servicios') || pathname === '/cloud_computing' || pathname === '/networking' || pathname === '/ciberseguridad' || pathname === '/equipamiento' ? 'active-link' : ''}`}
+                href="#"
                 role="button"
                 aria-expanded={dropdownOpen ? 'true' : 'false'}
                 onClick={(e) => {
@@ -78,21 +79,26 @@ export default function Header() {
               >
                 Nuestras Soluciones
               </a>
+              
               <ul className={`dropdown-menu${dropdownOpen ? ' show' : ''}`}>
-                <li><a className="dropdown-item" href="/servicios?section=equipamiento">Equipamiento</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=cloud">Cloud Computing</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=networking">Networking</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=licencias">Licenciamiento</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=web">Desarrollo Web</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=helpdesk">Help Desk</a></li>
-                <li><a className="dropdown-item" href="/servicios?section=consultoria">Consultoría</a></li>
+                {/* 2. ENLACES CORREGIDOS A SUS PROPIAS CARPETAS USANDO <Link> */}
+                <li><Link className="dropdown-item" href="/equipamiento" onClick={() => setDropdownOpen(false)}>Equipamiento</Link></li>
+                <li><Link className="dropdown-item" href="/cloud_computing" onClick={() => setDropdownOpen(false)}>Cloud Computing</Link></li>
+                <li><Link className="dropdown-item" href="/networking" onClick={() => setDropdownOpen(false)}>Networking</Link></li>
+                <li><Link className="dropdown-item" href="/licenciamiento" onClick={() => setDropdownOpen(false)}>Licenciamiento</Link></li>
+                <li><Link className="dropdown-item" href="/desarrollo_web" onClick={() => setDropdownOpen(false)}>Desarrollo Web</Link></li>
+                <li><Link className="dropdown-item" href="/help_desk" onClick={() => setDropdownOpen(false)}>Help Desk</Link></li>
+                <li><Link className="dropdown-item" href="/consultoria" onClick={() => setDropdownOpen(false)}>Consultoría</Link></li>
+                <li><Link className="dropdown-item" href="/videovigilancia" onClick={() => setDropdownOpen(false)}>Videovigilancia</Link></li>
+                <li><Link className="dropdown-item" href="/ciberseguridad" onClick={() => setDropdownOpen(false)}>Ciberseguridad</Link></li>
               </ul>
             </li>
+            
             <li className="nav-item">
-              <a className={`nav-link font-custom ${pathname === '/contactenos' ? 'active-link' : ''}`} href="/contactenos">Contáctenos</a>
+              <Link className={`nav-link font-custom ${pathname === '/contactenos' ? 'active-link' : ''}`} href="/contactenos">Contáctenos</Link>
             </li>
             <li className="nav-item">
-              <a className={`nav-link font-custom ${pathname === '/novedades' ? 'active-link' : ''}`} href="/novedades">Novedades</a>
+              <Link className={`nav-link font-custom ${pathname === '/novedades' ? 'active-link' : ''}`} href="/novedades">Novedades</Link>
             </li>
           </ul>
         </div>

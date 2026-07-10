@@ -1290,3 +1290,306 @@ body {
   color: white;
   
 }
+
+/*CUERPO DE CLOUD COMPUTING COLORES ETC*/
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-parallax {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/servicios/cloudreal.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-parallax {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(13, 17, 79, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/*texto flotante*/
+.z-1 {
+  z-index: 2;
+}
+/* EFECTOS SUAVES AL HACER SCROLL */
+.reveal {
+  opacity: 0;
+  transition: opacity 0.9s ease, transform 0.9s ease;
+  will-change: opacity, transform;
+}
+
+.reveal-down {
+  transform: translateY(-45px);
+}
+
+.reveal-right {
+  transform: translateX(70px);
+}
+
+.reveal-left {
+  transform: translateX(-70px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-blanco {
+  background-color: #ffffff !important; /* Forzamos el fondo blanco */
+  color: #212529; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-migracion {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-arquitectura {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #00a8ff;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-cloud {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-cloud {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-imagen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/3bloquecloud.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-texto {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-imagen {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/3bloquecloud.webp");
+  }
+
+  .bloque-operaciones-texto {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+/*CUERPO DE CIBERSEGURIDAD COLORES ETC-----------------------------------------------------------------*/
+
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-paraciber {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/servicios/ciberseguridadw.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-paraciber {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 15, 15, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-negro {
+  background-color: #505050 !important; /* Forzamos el fondo blanco */
+  color: #212529; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-migracion {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-arquitectura {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #00a8ff;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-ciberseguridad1 {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-ciberseguridad1{
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-ciberseguridad1 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/cibersegurida3.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-texto {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-ciberseguridad {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/cibersegurida3.webp");
+  }
+
+  .bloque-operaciones-texto {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+
+

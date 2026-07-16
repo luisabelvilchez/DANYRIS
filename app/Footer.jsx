@@ -29,7 +29,7 @@ export default function Footer() {
         <div className="row row-cols-1 row-cols-md-5 g-4">
 
 
-          <div className="col border-end border-white pe-md-4 mb-4">
+          <div className="col-12 col-md-4 border-end border-white pe-md-4 mb-4">
             <img
               src="/img/Logo_DANYRIS-Blanco-Horizontal.png"
               alt="Danyris_SAC"
@@ -55,8 +55,8 @@ export default function Footer() {
           </div>
 
           {/* Columna 2 */}
-          <div className="col">
-            <h5 className={`mb-3 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>ACERCA DE DANYRIS SAC</h5>
+          <div className="col-12 col-sm-6 col-md-2 mb-4">
+            <h5 className={`mb-3 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>ACERCA DE DANYRIS</h5>
             <ul className="list-unstyled">
               <li className={`punto fade-up ${isVisible ? 'visible' : ''}`}><p className='politica'>Políticas ISO</p></li>
               <li className={`punto fade-up ${isVisible ? 'visible' : ''}`}><p className='politica'>Política antisoborno</p></li>
@@ -71,10 +71,17 @@ export default function Footer() {
               <a href="https://www.instagram.com/stdanyris/" target="_blank"><i className="fab fa-instagram fa-lg"></i></a>
               <a href="https://www.linkedin.com/company/soluciones-tecnologicas-danyris/" target="_blank"><i className="fab fa-linkedin fa-lg"></i></a>
             </div>
+
+            <h6 className={`mt-4 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>UBICANOS:</h6>
+            <p className={`font-tittle fade-up ${isVisible ? 'visible' : ''}`}>
+              Jr. Ernesto Rutherford Mz.G, Lt.4, Urb. Primavera - San Borja., San Borja, Peru, 15037
+            </p>
+            
+
           </div>
 
           {/* Columna 3 */}
-          <div className="col">
+          <div className="col-12 col-sm-6 col-md-2 mb-4">
             <h5 className={`mb-3 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>Menú</h5>
             <ul className="list-unstyled">
               {["Inicio", "Nosotros", "Nuesras Soluciones", "Contactenos", "Novedades"].map((text, i) => (
@@ -84,7 +91,7 @@ export default function Footer() {
               ))}
             </ul>
           </div>
-          <div className="col">
+          <div className="col-12 col-sm-6 col-md-2 mb-4">
             <h5 className={`mb-3 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>Marcas</h5>
             <ul className="list-unstyled">
               {["Lenovo", "HP", "ASUS", "Epson", "Ubiquiti", "Logitech", "Microsoft"].map((brand, i) => (
@@ -97,18 +104,19 @@ export default function Footer() {
 
 
           {/* Columna 4: Información de contacto */}
-          <div className="col">
+          <div className="col-12 col-sm-6 col-md-2 mb-4">
             <h5 className={`mb-3 font-tittle fade-up ${isVisible ? 'visible' : ''}`}>Contacto</h5>
 
             <div className={`info-item d-flex mb-2 fade-up ${isVisible ? 'visible' : ''}`}>
               <i className="bi bi-telephone me-2 text-white"></i>
               <div>
                 <span className="text-gray-300">Teléfonos</span><br />
-                <strong className="text-white">
-                 01 741-0619<br />
+                <p className={`font-tittle fade-up ${isVisible ? 'visible' : ''}`}>
+                01 741-0619<br />
                 (+51) 991 863 749<br />
                 (+51) 913 589 865<br />
-                (+51) 991 824 695<br/> </strong>
+                (+51) 991 824 695<br/>
+            </p>
               </div>
             </div>
 
@@ -116,10 +124,11 @@ export default function Footer() {
               <i className="bi bi-whatsapp me-2 text-white"></i>
               <div>
                 <span className="text-gray-300">WhatsApp</span><br />
-                <strong className="text-white">
+                <p className={`font-tittle fade-up ${isVisible ? 'visible' : ''}`}>
                 991 863 749<br /> 
                 913 589 865<br />
-                991 824 695</strong>
+                991 824 695
+            </p>
               </div>
             </div>
 
@@ -127,7 +136,10 @@ export default function Footer() {
               <i className="bi bi-envelope me-2 text-white"></i>
               <div>
                 <span className="text-gray-300">Email</span><br />
-                <strong className="text-white">informes@danyris.com</strong>
+                <p className={`font-tittle fade-up ${isVisible ? 'visible' : ''}`}>
+                informes@danyris.com
+              </p>
+                
               </div>
             </div>
 

@@ -46,6 +46,11 @@ export default function ciberseguridadPage() {
     <p className="fs-6 text-white-50">
       Infraestructura segura, escalable y segura para el mercado peruano.
     </p>
+    <a 
+    href="https://wa.me/51991863749" target="_blank" rel="noopener noreferrer" className="videovigilancia-btn"
+    >
+      Solicitar asesoría
+    </a>
     </div>
     </div>
     
@@ -81,7 +86,7 @@ export default function ciberseguridadPage() {
     <div className="bloque-operaciones-ciberseguridad reveal reveal-left">
 
       {/* Imagen como fondo lateral */}
-      <div className="bloque-operaciones-imagen"></div>
+      <div className="bloque-operaciones-cibersegurida3"></div>
 
       {/* Texto */}
       <div className="bloque-operaciones-texto">
@@ -96,14 +101,14 @@ export default function ciberseguridadPage() {
           </p>
         </div>
 
-        <div className="d-flex align-items-start item-punto-clave">
+        <div className="d-flex align-items-start mb-4 item-punto-clave">
           <span className="icono-check-azul me-3 fw-bold fs-4">✓</span>
           <p className="fs-6 text-secondary m-0">
             Fortalece la reputación de tu empresa ofreciendo un entorno digital seguro y confiable
           </p>
         </div>
 
-        <div className="d-flex align-items-start item-punto-clave">
+        <div className="d-flex align-items-start mb-4 item-punto-clave">
           <span className="icono-check-azul me-3 fw-bold fs-4">✓</span>
           <p className="fs-6 text-secondary m-0">
             desarrollo de planes de contingencia y recuperación ante desastres para proteger tus datos críticos.

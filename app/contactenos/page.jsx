@@ -263,7 +263,20 @@ const [error, setError] = useState('');
                                     <strong>informes@danyris.com</strong>
                                 </div>
                             </div>
+                            
 
+                            
+                            <div class="info-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <div>
+                                    <span class="label">Ubícanos</span><br />
+                                    <strong>
+                                        Jr. Ernesto Rutherford<br />
+                                        Mz.G, Lt.4, Urb. Primavera<br />
+                                        San Borja, Peru, 15037
+                                    </strong>
+                                </div>
+                            </div>
                            
 
                             <h5>SÍGUENOS</h5>

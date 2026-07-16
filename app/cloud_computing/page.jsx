@@ -48,6 +48,11 @@ export default function CloudComputingPage() {
     <p className="fs-6 text-white-50">
       Infraestructura moderna, escalable y segura para el mercado peruano.
     </p>
+    <a 
+    href="https://wa.me/51991863749" target="_blank" rel="noopener noreferrer" className="videovigilancia-btn"
+    >
+      Solicitar asesoría
+    </a>
     </div>
     </div>
 
@@ -97,7 +102,7 @@ export default function CloudComputingPage() {
           </p>
         </div>
 
-        <div className="d-flex align-items-start item-punto-clave">
+        <div className="d-flex align-items-start mb-4 item-punto-clave">
           <span className="icono-check-azul me-3 fw-bold fs-4">✓</span>
           <p className="fs-6 text-secondary m-0">
             Flexibilidad a la medida: Eliges IaaS si necesitas máxima personalización de infraestructura, PaaS si buscas velocidad para crear software, o SaaS si requieres soluciones inmediatas y sin configuraciones.

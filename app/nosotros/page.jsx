@@ -23,7 +23,7 @@ export default function About() {
                             </p>
                         </div>
                         <div className="col-md-6">
-                            <img className="img-fluid rounded shadow" src="./img/about/Outsourcing-TI-3.jpg.png" alt="Equipo de trabajo" />
+                            <img className="img-fluid rounded shadow" src="/img/about/outsourcing-ti-3.png" alt="Equipo de trabajo" />
                         </div>
                     </div>
                 </div>

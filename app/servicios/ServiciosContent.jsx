@@ -203,6 +203,62 @@ export default function ServiciosContent() {
             </div>
           </div>
         </div>
+
+        {/* Servicio 8 */}
+        <div className="card">
+          <div className="card-body7" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" id="video" >
+            <h5 className="card-title">Videovigilancia</h5>
+            <p className="card-text">Instalación y soporte de cámaras de seguridad.</p>
+            <i className="bi bi-caret-down-fill"></i>
+            <div className="collapse" id="collapse8" data-bs-parent="#accordionServicios">
+              <div className="card card-body7">
+                <ul>
+                  <li className="list-item-servicio">Implementación de cámaras de seguridad</li>
+                  <li className="list-item-servicio">Grabación centralizada para cámaras analógicas y digitales</li>
+                  <li className="list-item-servicio">Revisión, configuración y soporte para cámaras de seguridad</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Servicio 9 */}
+        <div className="card">
+          <div className="card-body8" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" id="ciber" >
+            <h5 className="card-title">Ciberseguridad</h5>
+            <p className="card-text">Protección integral contra amenazas digitales.</p>
+            <i className="bi bi-caret-down-fill"></i>
+            <div className="collapse" id="collapse9" data-bs-parent="#accordionServicios">
+              <div className="card card-body8">
+                <ul>
+                  <li className="list-item-servicio">Instalar protección en computadoras y móviles. Detecta malware y comportamientos sospechosos.</li>
+                  <li className="list-item-servicio">Configurar backups automáticos en la nube o discos externos. Protege contra ransomware y pérdida de datos.</li>
+                  <li className="list-item-servicio">Desarrollo de planes de contingencia y recuperación ante insidentes</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       </div>
     </>
   );

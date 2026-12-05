@@ -13,7 +13,7 @@
 }
 
 .active-link {
-  color: darkgrey;
+  color: darkgrey !important;
   font-weight: bold;
 
   border-bottom: 2px solid darkgrey;
@@ -25,9 +25,10 @@
   color: white;
 }
 
-
-.font-custom:hover {
-  color: darkgrey
+.font-custom:hover,
+.font-custom:focus,
+.font-custom:active {
+  color: darkgrey !important;
 }
 
 .dropdown-menu {
@@ -890,6 +891,35 @@ a {
   z-index: 0;
 }
 
+.card-body7::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url('/img/servicios/videovigilancia.webp');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(40%);
+  z-index: 0;
+}
+
+.card-body8::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url('/img/servicios/cibersegurida3.webp');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(40%);
+  z-index: 0;
+}
+
+
 /* Asegura que el contenido esté encima del fondo */
 .card-body>*,
 .card-body1>*,
@@ -897,7 +927,9 @@ a {
 .card-body3>*,
 .card-body4>*,
 .card-body5>*,
-.card-body6>* {
+.card-body6>*,
+.card-body7>*,
+.card-body8>* {
   position: relative;
   z-index: 1;
 }
@@ -909,7 +941,9 @@ a {
 .card-body3:hover::before,
 .card-body4:hover::before,
 .card-body5:hover::before,
-.card-body6:hover::before {
+.card-body6:hover::before,
+.card-body7:hover::before,
+.card-body8:hover::before {
   filter: brightness(80%);
   transition: filter 0.5s ease;
 }
@@ -1289,3 +1323,1455 @@ body {
   color: white;
   
 }
+
+/*CUERPO DE CLOUD COMPUTING COLORES ETC*/
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-parallax {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/servicios/cloudreal.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-parallax {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(13, 17, 79, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/*texto flotante*/
+.z-1 {
+  z-index: 2;
+}
+/* EFECTOS SUAVES AL HACER SCROLL */
+.reveal {
+  opacity: 0;
+  transition: opacity 0.9s ease, transform 0.9s ease;
+  will-change: opacity, transform;
+}
+
+.reveal-down {
+  transform: translateY(-45px);
+}
+
+.reveal-right {
+  transform: translateX(70px);
+}
+
+.reveal-left {
+  transform: translateX(-70px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-blanco {
+  background-color: #ffffff !important; /* Forzamos el fondo blanco */
+  color: #212529; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-migracion {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-arquitectura {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #00a8ff;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-cloud {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-cloud {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-imagen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/3bloquecloud.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-texto {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-imagen {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/3bloquecloud.webp");
+  }
+
+  .bloque-operaciones-texto {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+/*CUERPO DE CIBERSEGURIDAD COLORES ETC-----------------------------------------------------------------*/
+
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-paraciber {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/servicios/ciberseguridadw.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-paraciber {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 15, 15, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-negro {
+  background-color: #000000 !important; /* Forzamos el fondo blanco */
+  color: #fafafb; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-migracion {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-arquitectura {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #00a8ff;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-ciberseguridad1 {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-ciberseguridad1{
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-cibersegurida3 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/cibersegurida3.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-texto {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-ciberseguridad {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/cibersegurida3.webp");
+  }
+
+  .bloque-operaciones-texto {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+/*CUERPO DE EQUIPAMIENTO COLORES ETC-----------------------------------------------------------------*/
+
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-paraequipamiento {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+ background-image: url('/img/equipamiento-TI-3.jpg');
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-paraequipa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-blancor {
+  background-color: #000000 !important; /* Forzamos el fondo blanco */
+  color: #fafafb; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-equipamiento {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-amarillo {
+  color: #e0b400;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-arquitecturaequip {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #ffffff;
+}
+
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-equipamiento {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-equipamiento{
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-equipamiento {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/EQUIPAMIENTOTI.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-equipamiento2 {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-equipamiento {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/EQUIPAMIENTOTI.webp");
+  }
+
+  .bloque-operaciones-equipamiento {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+/* PARTE DE LA PESTAÑA DE MIKROTIK*/
+
+/* Contenedor del Slider */
+.seccion-mikrotik-slider {
+  overflow: hidden;
+  min-height: 550px;
+}
+
+/* Animaciones del efecto desvanecer (Fade) */
+.contenedor-fade {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(10px); /* Le da un sutil empuje hacia abajo al desaparecer */
+}
+
+/* Imagen del Producto */
+.img-producto-slider {
+  max-height: 350px;
+  object-fit: contain;
+  filter: drop-shadow(0px 15px 30px rgba(0, 0, 0, 0.5));
+}
+
+/* Texto mutado para fondos oscuros */
+.text-light-muted {
+  color: #d1d5db;
+}
+
+/* Botones / Pestañas inferiores */
+.btn-tab-mikrotik {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #9ca3af;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-tab-mikrotik:hover {
+  color: #ffffff;
+}
+
+/* Pestaña Activa (Estilo MikroTik con línea blanca/azul) */
+.btn-tab-mikrotik.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff; /* Si prefieres el azul de tu página usa el color del icono-check-azul */
+}
+/* Añade o edita esta regla en tu global.css para mejorar el comportamiento del menú inferior */
+.selector-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Una línea sutil divisoria arriba de los botones */
+  padding-top: 15px;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-gris {
+  background-color: #000000 !important; /* Forzamos el fondo blanco */
+  color: #474747; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-equipamiento {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #ffffff;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-networking {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-networking{
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+.bloque-operaciones-networking{
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Imagen grande lateral con desvanecido */
+.bloque-operaciones-networking2 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/redesss.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Texto encima, hacia la derecha */
+.bloque-operaciones-equipamiento2 {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* para movil */
+@media (max-width: 768px) {
+  .bloque-operaciones-cloud {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-networking {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/redesss.webp");
+  }
+
+  .bloque-operaciones-networking {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+
+
+/* primera parte de licenciamiento----------------------------------------------------------------------------------------------------------------*/
+
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:50vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-paralicenciamiento {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/licenciamientoreal.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 110vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-paralicenciamiento {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-verde {
+  background-color: #ffffff !important; /* Forzamos el fondo blanco */
+  color: #474747; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda */
+.titulo-equipamiento {
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-azul {
+  color: #4226a7;
+}
+
+/* Párrafo descriptivo de la derecha */
+.descripcion-licenciamiento {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #36005a;
+}
+
+/* --- TERCER CUERPO SEPARADO --- */
+.seccion-explicacion-licenciamiento2 {
+  background-color: #ffffff;
+  color: #212529;
+  overflow: hidden;
+}
+
+/* Contenedor principal de la sección */
+.bloque-operaciones-licenciamiento {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* CLASE NUEVA Y ÚNICA PARA LA IMAGEN (Izquierda) */
+.bloque-operaciones-licenciamiento-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 58%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0) 45%, rgba(255,255,255,0.95) 88%, #ffffff 100%),
+    url("/img/servicios/licenciamiento.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* CLASE NUEVA Y ÚNICA PARA EL TEXTO (Derecha) */
+.bloque-operaciones-licenciamiento-txt {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  margin-left: auto;
+  padding: 70px 8% 70px 30px;
+}
+
+.texto-resaltado-azul {
+  color: #00a8ff;
+}
+
+.icono-check-azul {
+  color: #00a8ff;
+  margin-top: -4px;
+  line-height: 1;
+}
+
+.item-punto-clave p {
+  line-height: 1.6;
+}
+
+/* Diseño adaptativo para Móviles */
+@media (max-width: 768px) {
+  .bloque-operaciones-licenciamiento {
+    min-height: auto;
+    display: block;
+  }
+
+  .bloque-operaciones-licenciamiento-img {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background-image: 
+      linear-gradient(to bottom, rgba(255,255,255,0) 55%, #ffffff 100%),
+      url("/img/servicios/licenciamiento.jpg");
+  }
+
+  .bloque-operaciones-licenciamiento-txt {
+    width: 100%;
+    padding: 35px 25px;
+    margin-left: 0;
+  }
+}
+
+/*DESARROLLO WEB*/
+.desarrollo-web-page {
+  width: 100%;
+  min-height: 760px;
+  background-image: url('/img/servicios/desarrollo-web.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top: 5px solid #0b8fc5;
+  position: relative;
+  overflow: hidden;
+}
+
+.desarrollo-overlay {
+  width: 100%;
+  min-height: 760px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 12, 25, 0.78) 0%,
+    rgba(2, 12, 25, 0.55) 45%,
+    rgba(2, 12, 25, 0.88) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+}
+
+.desarrollo-contenido {
+  width: 100%;
+  max-width: 1180px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.desarrollo-etiqueta {
+  color: #00aaff;
+  font-size: 20px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.desarrollo-titulo {
+  font-size: clamp(42px, 6vw, 78px);
+  font-weight: 800;
+  line-height: 1.05;
+  margin: 0;
+  color: #ffffff;
+}
+
+.desarrollo-titulo span {
+  display: block;
+  color: #00aaff;
+}
+
+.desarrollo-descripcion {
+  max-width: 700px;
+  margin: 18px auto 280px;
+  color: #dce8f5;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.desarrollo-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.desarrollo-card {
+  min-height: 135px;
+  padding: 24px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  color: #172033;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.desarrollo-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.48);
+}
+
+.desarrollo-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #0b2b45;
+}
+
+.desarrollo-card p {
+  font-size: 15px;
+  line-height: 1.45;
+  margin: 0;
+  color: #445066;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .desarrollo-descripcion {
+    margin-bottom: 180px;
+  }
+
+  .desarrollo-tarjetas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .desarrollo-web-page,
+  .desarrollo-overlay {
+    min-height: auto;
+  }
+
+  .desarrollo-overlay {
+    padding: 60px 18px;
+  }
+
+  .desarrollo-descripcion {
+    margin-bottom: 80px;
+    font-size: 16px;
+  }
+
+  .desarrollo-tarjetas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*primera parte del servicios help desk---------------------------------------*/
+.cuerpo-servicio-cloud{
+  /*background-color:#3B65E3;*/
+  min-height:30vh;
+}
+/*EFECTO DE ATRAPARIMAGEN DENTRO*/
+.banner-help-desk {
+  position: relative;
+  /* La ruta corregida empieza con '/' y NO incluye 'public' */
+  background-image: url('/img/soporte-ti.webp'); 
+  background-size: cover;
+  background-position: center;
+/*el efecto llamado paralax*/
+/*background-attachment: fixed;*/
+/*altura del banner*/
+height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+}
+
+/*capa oscura de ser necesario*/
+.overlay-parahelp {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Un azul oscuro con opacidad */
+  z-index: 1;
+}
+
+/* --- SEGUNDO CUERPO SEPARADO --- */
+
+.cuerpo-informacion-blancoo {
+  background-color: #ffffff !important; /* Forzamos el fondo blanco */
+  color: #474747; /* Texto principal en color negro/oscuro */
+}
+
+/* Título de la izquierda (Ahora en una sola línea completa) */
+.titulo-help-desk {
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  width: 100%;
+  /* Evita saltos de línea raros en pantallas grandes */
+  white-space: normal; 
+}
+
+/* Palabra o frase resaltada en azul */
+.texto-resaltado-negroo {
+  color: #4226a7;
+  display: inline-block; /* Asegura que se comporte bien junto al texto */
+}
+
+/* Párrafo descriptivo de la derecha (por si lo vuelves a usar) */
+.descripcion-helpdesk {
+  font-size: 1.5rem; /* Equivalente al fs-4 de bootstrap */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #36005a;
+}
+
+
+/* --- NUEVA SECCIÓN DE ICONOS CIRCULARES --- */
+
+.circulo-icono-servicio {
+  width: 120px; /* Tamaño del círculo */
+  height: 120px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 4px solid #e9ecef; /* Borde gris suave por defecto */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.icono-emoji {
+  font-size: 2.2rem; /* Tamaño del icono/emoji interno */
+  transition: transform 0.3s ease;
+}
+
+/* --- EFECTOS HOVER (Interacción visual) --- */
+
+/* Cuando pasas el mouse por encima de la columna */
+.col-servicio-item:hover .circulo-icono-servicio {
+  border-color: #ffcc00; /* Cambia al color amarillo corporativo de tus botones */
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.col-servicio-item:hover .icono-emoji {
+  transform: scale(1.15); /* Hace crecer sutilmente el icono */
+}
+
+/* Ajuste responsivo para que en celulares no se vea gigante */
+@media (max-width: 576px) {
+  .circulo-icono-servicio {
+    width: 90px;
+    height: 90px;
+    border-width: 3px;
+  }
+  .icono-emoji {
+    font-size: 1.8rem;
+  }
+}
+
+/*consultoria de sapb1*/
+
+
+
+.sapb1-section {
+  width: 100%;
+  padding: 90px 20px;
+  background: #f4f7fb;
+  border-top: 5px solid #0b8fc5;
+}
+
+.sapb1-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.sapb1-card {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  min-height: 520px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #0b1d2e;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+.sapb1-image {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.sapb1-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sapb1-content {
+  position: relative;
+  padding: 70px 55px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #071827 0%, #102f46 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sapb1-label {
+  color: #f7b500;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.sapb1-content h2 {
+  font-size: clamp(34px, 4vw, 56px);
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.sapb1-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #dbe7f3;
+  margin-bottom: 26px;
+}
+
+.sapb1-points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sapb1-points div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sapb1-points span {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #f7b500;
+  color: #071827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.sapb1-points p {
+  margin: 0;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* Tarjetas inferiores */
+.sapb1-mini-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: -45px;
+  padding: 0 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.sapb1-mini-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.16);
+  border: 1px solid rgba(11, 143, 197, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.sapb1-mini-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.25);
+}
+
+.sapb1-mini-card h3 {
+  color: #0b2b45;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.sapb1-mini-card p {
+  color: #4b5b6b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .sapb1-card {
+    grid-template-columns: 1fr;
+  }
+
+  .sapb1-image {
+    height: 360px;
+  }
+
+  .sapb1-mini-cards {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .sapb1-section {
+    padding: 60px 16px;
+  }
+
+  .sapb1-content {
+    padding: 45px 26px;
+  }
+
+  .sapb1-image {
+    height: 280px;
+  }
+}
+
+/*PARTE DE VIDEOVIGILANCIA*/
+.videovigilancia-hero {
+  width: 100%;
+  min-height: 720px;
+  position: relative;
+  background-image:
+    linear-gradient(90deg, rgba(3, 24, 39, 0.88) 0%, rgba(3, 24, 39, 0.68) 45%, rgba(3, 24, 39, 0.35) 100%),
+    url('/img/servicios/videovigilancia.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top: 5px solid #0b8fc5;
+  display: flex;
+  align-items: center;
+  padding: 90px 8%;
+  overflow: visible;
+}
+
+.videovigilancia-contenido {
+  max-width: 620px;
+  color: #ffffff;
+  margin-bottom: 110px;
+}
+
+.videovigilancia-etiqueta {
+  display: inline-block;
+  color: #0bb7ff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.videovigilancia-contenido h2 {
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 800;
+  line-height: 1.05;
+  margin: 0 0 18px;
+  color: #ffffff;
+}
+
+.videovigilancia-contenido p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #e3edf7;
+  max-width: 560px;
+  margin-bottom: 28px;
+}
+
+.videovigilancia-btn {
+  display: inline-block;
+  background: #ffffff;
+  color: #0b2b45;
+  padding: 13px 28px;
+  border-radius: 40px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.28);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.videovigilancia-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.38);
+}
+
+/* Tarjetas flotantes */
+.videovigilancia-tarjetas {
+  position: absolute;
+  left: 50%;
+  bottom: 55px; /* aquí las subimos y quedan dentro de la imagen */
+  transform: translateX(-50%);
+  width: 86%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  z-index: 2;
+}
+
+.videovigilancia-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  padding: 28px 22px;
+  min-height: 170px;
+  color: #142334;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.videovigilancia-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+.vigilancia-icono {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(11, 143, 197, 0.12);
+  color: #0b8fc5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.videovigilancia-card h3 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #0b2b45;
+  margin-bottom: 10px;
+}
+
+.videovigilancia-card p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #566678;
+  margin: 0;
+}
+
+/* Para que el contenido no choque con el footer */
+.videovigilancia-hero {
+  width: 100%;
+  min-height: 820px; /* más alto para que entren las tarjetas */
+  position: relative;
+  background-image:
+    linear-gradient(90deg, rgba(3, 24, 39, 0.88) 0%, rgba(3, 24, 39, 0.68) 45%, rgba(3, 24, 39, 0.35) 100%),
+    url('/img/servicios/videovigilancia.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top: 5px solid #0b8fc5;
+  display: flex;
+  align-items: center;
+  padding: 90px 8% 240px; /* espacio inferior para las tarjetas */
+  overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .videovigilancia-hero {
+    min-height: auto;
+    padding: 80px 5% 180px;
+  }
+
+  .videovigilancia-tarjetas {
+    grid-template-columns: repeat(2, 1fr);
+    bottom: -120px;
+  }
+
+  /*
+  .videovigilancia-hero + * {
+    margin-top: 150px;
+  }*/
+}
+
+@media (max-width: 576px) {
+  .videovigilancia-hero {
+    padding: 70px 20px 220px;
+    background-position: center;
+  }
+
+  .videovigilancia-contenido {
+    margin-bottom: 80px;
+  }
+
+  .videovigilancia-contenido h2 {
+    font-size: 38px;
+  }
+
+  .videovigilancia-contenido p {
+    font-size: 16px;
+  }
+
+  .videovigilancia-tarjetas {
+    grid-template-columns: 1fr;
+    bottom: -330px;
+  }
+
+  .videovigilancia-hero + * {
+    margin-top: 360px;
+  }
+}
+
+
+/* ==========================================================================
+   SECCIÓN DE NOVEDADES TECNOLÓGICAS (DANYRIS)
+   ========================================================================== */
+
+.novedades-section {
+  background-color: #ffffff;
+  padding: 60px 20px;
+}
+
+.novedades-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.novedades-vacio {
+  text-align: center;
+  color: #666666;
+  font-size: 1.1rem;
+}
+
+.novedades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.noticia-card {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #eef2f5;
+  transition: transform 0.3s ease;
+}
+
+.noticia-card:hover {
+  transform: translateY(-5px);
+}
+
+.noticia-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #eceff1;
+}
+
+.noticia-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.noticia-fuente {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #0088ff; /* Azul característico */
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.noticia-titulo {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1d2327;
+  margin: 0 0 10px 0;
+}
+
+.noticia-descripcion {
+  font-size: 13px;
+  color: #50575e;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.noticia-btn {
+  align-self: flex-start;
+  background-color: #ffcc00; /* Botón amarillo */
+  color: #1d2327;
+  padding: 10px 18px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.noticia-btn:hover {
+  background-color: #e6b800;
+  color: #000000;
+}
+
+
+
+
+
